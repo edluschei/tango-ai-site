@@ -38,6 +38,11 @@ doesn't sell, share or advertise with anything.</p>
   <li><strong>Location (directions mode only).</strong> If you turn on directions mode, the app sends your phone's
   current location with each message so Tango can find nearby places and routes using Amazon Location Service.
   Your location isn't stored by Tango AI's server. With directions mode off, no location is sent.</li>
+  <li><strong>Photos.</strong> Photos you attach are resized on your phone and sent with your message to Claude on
+  Amazon Bedrock so Tango can look at them. They aren't stored by Tango AI's server.</li>
+  <li><strong>Weather.</strong> When you ask about the weather, the server looks up the forecast from
+  <a href="https://open-meteo.com/">Open-Meteo</a> by sending it the coordinates of the place (your current location
+  if directions mode is on, otherwise the place you named). Nothing else about you is sent.</li>
   <li><strong>Chat history on your phone.</strong> The current conversation is kept only in the app's memory and
   disappears when you start a new chat or close the app.</li>
   <li><strong>Voice input.</strong> If you use the microphone button, your speech is turned into text by your phone's
