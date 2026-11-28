@@ -36,8 +36,10 @@ doesn't sell, share or advertise with anything.</p>
   <li><strong>Voice input.</strong> If you use the microphone button, your speech is turned into text by your phone's
   speech recognition service. Where your phone supports it, this happens on the device. Audio is never sent to
   Tango AI's server. Only the text you choose to send is.</li>
-  <li><strong>Read-aloud.</strong> If you turn on read-aloud, replies are spoken by your phone's built-in
-  text-to-speech engine. The text isn't sent anywhere else to be spoken.</li>
+  <li><strong>Read-aloud.</strong> If you turn on read-aloud or hands-free mode, replies are spoken either by your
+  phone's built-in text-to-speech engine (nothing leaves the phone) or, if you pick an Amazon Polly voice, by
+  sending the reply text to Amazon Polly (part of Amazon Web Services) to turn it into audio. The text and audio
+  aren't saved by Tango AI's server.</li>
   <li><strong>Sign-in tokens.</strong> The app stores its sign-in tokens on your phone, encrypted with a key kept in the
   Android Keystore, and excludes them from device backups.</li>
 </ul>
@@ -54,8 +56,8 @@ doesn't sell, share or advertise with anything.</p>
 including the Limited Use requirements.</p>
 
 <h2>Service providers</h2>
-<p>The app runs on Amazon Web Services (Amazon Cognito, API Gateway, AWS Lambda, Amazon DynamoDB and Amazon
-Bedrock) in the United States. Claude is a model made by Anthropic and is provided through Amazon Bedrock.</p>
+<p>The app runs on Amazon Web Services (Amazon Cognito, API Gateway, AWS Lambda, Amazon DynamoDB, Amazon
+Bedrock and Amazon Polly) in the United States. Claude is a model made by Anthropic and is provided through Amazon Bedrock.</p>
 
 <h2>Deleting your information</h2>
 <p>To stop using Tango AI and have your account and allowlist entry deleted, email the contact address below.
